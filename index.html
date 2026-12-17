@@ -394,7 +394,7 @@
   @media (min-width: 640px) {
     .privacy-grid { grid-template-columns: 1fr 1fr; }
   }
-  .privacy-link { margin-top: 8px; }
+  .privacy-link { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 
   /* Notas de versão */
   .versions-list {
@@ -697,7 +697,10 @@
           <p>Sua conta e seus dados podem ser apagados a qualquer momento, direto no app sem precisar abrir chamado nem esperar resposta.</p>
         </div>
       </div>
-      <p class="privacy-link"><a href="https://fechajogo.vercel.app/privacy.html" class="btn btn-outline">Ler a política de privacidade</a></p>
+      <div class="privacy-link">
+        <a href="https://fechajogo.vercel.app/privacy.html" class="btn btn-outline">Ler a política de privacidade</a>
+        <a href="https://fechajogo.vercel.app/terms.html" class="btn btn-outline">Ler os termos de serviço</a>
+      </div>
     </div>
   </section>
 
@@ -797,6 +800,7 @@
       <a href="mailto:fechajogo@gmail.com">fechajogo@gmail.com</a>
       <a href="https://www.instagram.com/fechajogo/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://fechajogo.vercel.app/privacy.html">Política de privacidade</a>
+      <a href="https://fechajogo.vercel.app/terms.html">Termos de serviço</a>
     </nav>
   </div>
 </footer>
